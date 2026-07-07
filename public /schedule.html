@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Murder Mystery Book Club - Schedule</title>
+  <!-- Linked external stylesheet for Lab 2 -->
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js"></script>
+</head>
+<body>
+
+  <header>
+    <h1>Murder Mystery Book Club</h1>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="schedule.html">Schedule</a>
+      <a href="registration.html">Registration</a>
+    </nav>
+  </header>
+
+  <main class="container">
+
+    <section aria-labelledby="schedule-heading">
+      <h2 id="schedule-heading">Spring/Summer 2026 Meeting Schedule</h2>
+      <p>
+        All meetings are held on <strong>Mondays</strong> in <strong>Room CRX 440-442</strong>
+        at the University of Ottawa. New members are welcome to drop in at any session.
+        Check the table below for the book of the week and the meeting time.
+      </p>
+      <p>
+        <em>* The current week is highlighted. Times may occasionally vary — always confirm via
+        <a href="mailto:mmbc@uottawa.ca">email</a> if unsure.</em>
+      </p>
+
+      <div class="filter-bar">
+        <label for="genre-filter">Filter by sub-genre:</label>
+        <select id="genre-filter">
+          <option value="all">All genres</option>
+          <option value="Classic Whodunit">Classic Whodunit</option>
+          <option value="Nordic Noir">Nordic Noir</option>
+          <option value="Psychological Thriller">Psychological Thriller</option>
+          <option value="Hard-Boiled Noir">Hard-Boiled Noir</option>
+          <option value="Historical Mystery">Historical Mystery</option>
+          <option value="Dark Academia / Suspense">Dark Academia / Suspense</option>
+          <option value="Gothic Mystery">Gothic Mystery</option>
+          <option value="Cozy Mystery">Cozy Mystery</option>
+          <option value="Historical Thriller">Historical Thriller</option>
+          <option value="Contemporary Whodunit">Contemporary Whodunit</option>
+          <option value="Mystery / Literary Fiction">Mystery / Literary Fiction</option>
+        </select>
+      </div>
+
+      <!-- Wrapped in responsive div to handle mobile screens cleanly -->
+      <div class="table-responsive">
+        <table>
+          <caption>Weekly Meeting Schedule, Spring/Summer 2026</caption>
+          <thead>
+            <tr>
+              <th scope="col">Date (Monday)</th>
+              <th scope="col">Book Title</th>
+              <th scope="col">Author</th>
+              <th scope="col">Sub-Genre</th>
+              <th scope="col">Time</th>
+              <th scope="col">Room</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>May 12, 2026</td>
+              <td><em>And Then There Were None</em></td>
+              <td>Agatha Christie</td>
+              <td>Classic Whodunit</td>
+              <td>6:00 PM - 7:30 PM</td>
+              <td>CRX 440-442</td>
+            </tr>
+            <tr>
+              <td>May 19, 2026</td>
+              <td><em>The Girl with the Dragon Tattoo</em></td>
+              <td>Stieg Larsson</td>
+              <td>Nordic Noir</td>
+              <td>6:00 PM - 7:30 PM</td>
+              <td>CRX 440-442</td>
+            </tr>
+            <tr class="current-week">
+              <td>May 26, 2026 ★</td>
+              <td><em>In the Woods</em></td>
+              <td>Tana French</td>
+              <td>Psychological Thriller</td>
+              <td>6:00 PM - 7:30 PM</td>
+              <td>CRX 440-442</td>
+            </tr>
+            <tr>
+              <td>June 2, 2026</td>
+              <td><em>The Big Sleep</em></td>
+              <td>Raymond Chandler</td>
+              <td>Hard-Boiled Noir</td>
+              <td>5:30 PM - 7:00 PM</td>
+              <td>CRX 440-442</td>
+            </tr>
+            <tr>
+              <td>June 9, 2026</td>
+              <td><em>Gone Girl</em></td>
+              <td>Gillian Flynn</td>
+              <td>Psychological Thriller</td>
+              <td>6:00 PM - 7:30 PM</td>
+              <td>CRX 440-442</td>
+            </tr>
+            <tr>
+              <td>June 16, 2026</td>
+              <td><em>The Name of the Rose</em></td>
+              <td>Umberto Eco</td>
+              <td>Historical Mystery</td>
+              <td>6:00 PM - 7:30 PM</td>
+              <td>CRX 440-442</td>
+            </tr>
+            <tr>
+              <td>June 23, 2026</td>
+              <td><em>The Secret History</em></td>
+              <td>Donna Tartt</td>
+              <td>Dark Academia / Suspense</td>
+              <td>6:00 PM - 7:30 PM</td>
+              <td>CRX 440-442</td>
+            </tr>
+            <tr>
+              <td>June 30, 2026</td>
+              <td><em>Rebecca</em></td>
+              <td>Daphne du Maurier</td>
+              <td>Gothic Mystery</td>
+              <td>5:30 PM - 7:00 PM</td>
+              <td>CRX 440-442</td>
+            </tr>
+            <tr>
+              <td>July 7, 2026</td>
+              <td><em>The Thursday Murder Club</em></td>
+              <td>Richard Osman</td>
+              <td>Cozy Mystery</td>
+              <td>6:00 PM - 7:30 PM</td>
+              <td>CRX 440-442</td>
+            </tr>
+            <tr>
+              <td>July 14, 2026</td>
+              <td><em>The Alienist</em></td>
+              <td>Caleb Carr</td>
+              <td>Historical Thriller</td>
+              <td>6:00 PM - 7:30 PM</td>
+              <td>CRX 440-442</td>
+            </tr>
+            <tr>
+              <td>July 21, 2026</td>
+              <td><em>Knives Out</em> (screenplay + discussion)</td>
+              <td>Rian Johnson</td>
+              <td>Contemporary Whodunit</td>
+              <td>6:00 PM - 8:00 PM</td>
+              <td>CRX 440-442</td>
+            </tr>
+            <tr>
+              <td>July 28, 2026</td>
+              <td><em>A Gentleman in Moscow</em></td>
+              <td>Amor Towles</td>
+              <td>Mystery / Literary Fiction</td>
+              <td>6:00 PM - 7:30 PM</td>
+              <td>CRX 440-442</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section aria-labelledby="location-heading">
+      <h2 id="location-heading">Finding Us</h2>
+      <p>
+        We meet in <strong>Room CRX 440-442</strong>, located on the fourth floor of the
+        <strong>Learning Crossroads (CRX)</strong> at the University of Ottawa, 100 Louis-Pasteur Private, Ottawa, ON.
+        Look for the signs near the elevator lobby on the fourth floor.
+      </p>
+      <p>
+        For campus maps and directions, visit the
+        <a href="https://www.uottawa.ca/en/maps-and-directions" target="_blank" rel="noopener noreferrer">
+          University of Ottawa Maps and Directions page
+        </a>.
+      </p>
+      <a href="registration.html" class="button-link">Register for the Club</a>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Murder Mystery Book Club - CSI 3140 Lab 2</p>
+  </footer>
+
+</body>
+</html>
