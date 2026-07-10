@@ -199,3 +199,19 @@ document.addEventListener('DOMContentLoaded', function () {
         });
     }
 });
+
+// Server communication 
+async function loadEvents() {
+    const response = await fetch("/api/registrations");
+    const events = await response.json();
+
+    const list = document.querySelector("#registration-form");
+    list.innerHTML = "";
+
+    events.forEach(function (event) {
+        const item = document.createElement("li");
+        item.textContent = `${event.title} - ${event.category}`;
+        list.appendChild(item);
+    });
+}
+loadEvents();
